@@ -23,6 +23,8 @@ function App() {
               <Route path='/MidtermLab/pages/Services' element={<Services/>}/>
               <Route path='/MidtermLab/pages/BookRequest' element={<BookRequest/>}/>
               <Route path='/MidtermLab/pages/EventFeedback' element={<EventFeedback/>}/>
+              <Route path='/MidtermLab/pages/Contact' element={<Contact/>}/>
+              
             </Routes>
           </div>
       </BrowserRouter>
