@@ -18,12 +18,11 @@ function App() {
         <DesktopHeader/>
           <div className='BodyContent'>
             <Routes>
-              <Route path='/' element={<Home/>}/>
-              <Route path='/pages/About' element={<About/>}/>
-              <Route path='/pages/Services' element={<Services/>}/>
-              <Route path='/pages/Contact' element={<Contact/>}/>
-              <Route path='/pages/BookRequest' element={<BookRequest/>}/>
-              <Route path='/pages/EventFeedback' element={<EventFeedback/>}/>
+              <Route path='/MidtermLab/' element={<Home/>}/>
+              <Route path='/MidtermLab/pages/About' element={<About/>}/>
+              <Route path='/MidtermLab/pages/Services' element={<Services/>}/>
+              <Route path='/MidtermLab/pages/BookRequest' element={<BookRequest/>}/>
+              <Route path='/MidtermLab/pages/EventFeedback' element={<EventFeedback/>}/>
             </Routes>
           </div>
       </BrowserRouter>

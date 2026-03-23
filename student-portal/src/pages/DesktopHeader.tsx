@@ -11,20 +11,20 @@ export default function DesktopHeader() {
             <div className="navigationContainerDesktop">
                 <div className="MobileDeskToggle"><div className="Logocontainer">Student Portal</div><div className="MobileButton" onClick={toogleMenus} style={{display:"none"}}>MENU</div></div>
                 <div className="naviationLinkContainer">
-                    <NavLink className="NavigationLinks" to="/">Home</NavLink>
-                    <NavLink className="NavigationLinks" to="/pages/About">About</NavLink>
-                    <NavLink className="NavigationLinks" to="/pages/Services">Services</NavLink>
-                    <NavLink className="NavigationLinks" to="/pages/Contact">Contact</NavLink>
-                    <NavLink className="NavigationLinks" to="/pages/BookRequest">Book Request</NavLink>
-                    <NavLink className="NavigationLinks" to="/pages/EventFeedback">Event Feedback</NavLink>
+                    <NavLink className="NavigationLinks" to="/MidtermLab/">Home</NavLink>
+                    <NavLink className="NavigationLinks" to="/MidtermLab/pages/About">About</NavLink>
+                    <NavLink className="NavigationLinks" to="/MidtermLab/pages/Services">Services</NavLink>
+                    <NavLink className="NavigationLinks" to="/MidtermLab/pages/Contact">Contact</NavLink>
+                    <NavLink className="NavigationLinks" to="/MidtermLab/pages/BookRequest">Book Request</NavLink>
+                    <NavLink className="NavigationLinks" to="/MidtermLab/pages/EventFeedback">Event Feedback</NavLink>
                 </div>
                 <div style={{display:isVisible}} className="naviationLinkContainerMobile">
-                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/">Home</NavLink>
-                    <NavLink  onClick={toogleMenus} className="NavigationLinks" to="/pages/About">About</NavLink>
-                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/pages/Services">Services</NavLink>
-                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/pages/Contact">Contact</NavLink>
-                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/pages/BookRequest">Book Request</NavLink>
-                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/pages/EventFeedback">Event Feedback</NavLink>
+                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/MidtermLab/">Home</NavLink>
+                    <NavLink  onClick={toogleMenus} className="NavigationLinks" to="/MidtermLab/pages/About">About</NavLink>
+                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/MidtermLab/pages/Services">Services</NavLink>
+                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/MidtermLab/pages/Contact">Contact</NavLink>
+                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/MidtermLab/pages/BookRequest">Book Request</NavLink>
+                    <NavLink onClick={toogleMenus} className="NavigationLinks" to="/MidtermLab/pages/EventFeedback">Event Feedback</NavLink>
                 </div>
             </div>
         </>
