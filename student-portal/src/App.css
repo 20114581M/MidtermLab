@@ -1,0 +1,89 @@
+body{
+  background: white;
+  width: -webkit-fill-available;
+}
+:root{
+  width: -webkit-fill-available;
+  height: 100vh;
+}
+
+a{
+  color: grey;  
+  text-decoration: none;
+}
+.navigationContainerDesktop{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-left: 30px;
+  padding-right: 30px;
+  background-color: #121212;
+  padding: 19px;
+}
+.Logocontainer{
+  font-size: 20px;
+    color: white;
+}
+.naviationLinkContainer{
+  display: flex;
+  flex-direction: row;
+  gap: 27px;
+}
+a:active{
+  color:white
+}
+.naviationLinkContainerMobile{
+  display: none;
+}
+.BodyContent{
+  text-align: center;
+    margin-top: 63px;
+}
+.ControlledForm{
+  display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+.InputText{
+  padding: 8px;
+  border-radius: 9px;
+}
+table{
+  width: -webkit-fill-available;
+}
+@media screen and (max-width: 697px) {
+      .MobileButton{
+        display: flex !important;
+      }
+      .navigationContainerDesktop{
+        display: flex;
+        flex-direction: column !important;
+        justify-content: space-between;
+        padding-left: 30px;
+        padding-right: 30px;
+        background-color: #121212;
+        padding: 19px;
+      }
+      .MobileButton {
+        display: flex !important;
+        color:white
+    }
+    .MobileDeskToggle{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .naviationLinkContainer {
+      display: none;
+    }
+    .naviationLinkContainerMobile{
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 18px;
+
+    }
+
+}
